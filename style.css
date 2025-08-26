@@ -1,0 +1,23 @@
+h1{
+    text-align: center;
+    font-size: 50px;
+    color: rgb(14, 14, 113);
+}
+
+h2{font-size: 30px;
+    color: rgb(14, 14, 97);
+
+}
+
+img{
+    display: block;
+    margin: auto;
+}
+
+body{
+    background-color: rgba(120, 120, 233, 0.593);
+}
+
+p{
+    font-size: 30px;
+}
